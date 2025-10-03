@@ -1,0 +1,30 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# VS Code
+.vscode/
+
+# NuGet packages
+[Pp]ackages/
+*.nupkg
+
+# Publish output
+app.publish/
+
+# IIS Express
+[Ii][Ii][Ss]Express/
+
+# Logs / temp files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
